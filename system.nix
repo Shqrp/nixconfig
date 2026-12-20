@@ -39,10 +39,6 @@
       "vt.global_cursor_default=0"
     ];
     consoleLogLevel = 3;
-    initrd = {
-      verbose = false;
-      systemd.enable = true;
-    };
     loader.timeout = 0;
   };
   systemd.services."getty@tty1".enable = false;

@@ -30,7 +30,7 @@
       };
     };
   };
-  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr ];
+  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr_4 ];
   services.gnome.gnome-keyring.enable = true;
   # security.polkit.enable = true;
   # services.greetd = {
@@ -60,10 +60,11 @@
     enable = true;
     nssmdns4 = true;
     openFirewall = true;
-    publish = {
-      enable = true;
-      userServices = true;
-      domain = true;
+    settings.publish = {
+      disable-publishing = false;
+      disable-user-service-publishing = false;
+      publish-addresses = true;
+      publish-domain = true;
     };
   };
 
@@ -76,7 +77,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
   security.rtkit.enable = true;
 

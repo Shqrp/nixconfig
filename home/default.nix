@@ -51,6 +51,7 @@
         };
 
         pointerCursor = {
+          enable = true;
           gtk.enable = true;
           x11.enable = true;
           package = pkgs.graphite-cursors;
@@ -78,7 +79,7 @@
             # Libraries and backends
             thunar-volman
             tree-sitter
-            gcr
+            gcr_4
 
             # Developer stuff
             deno

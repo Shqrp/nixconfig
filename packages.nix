@@ -4,7 +4,7 @@
   environment.systemPackages = with pkgs; [
     # Libraries and backends
     libnotify
-    libsForQt5.qt5.qtwayland
+    qt5.qtwayland
     kdePackages.qtwayland
     kdePackages.qtsvg
     wireplumber
