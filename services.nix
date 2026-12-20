@@ -30,6 +30,8 @@
       };
     };
   };
+  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr ];
+  services.gnome.gnome-keyring.enable = true;
   # security.polkit.enable = true;
   # services.greetd = {
   #   enable = true;

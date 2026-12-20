@@ -203,6 +203,7 @@
         hl.exec_cmd("${pkgs.localsend}/bin/localsend_app --hidden")
         hl.exec_cmd("${pkgs.librepods}/bin/librepods --hide")
       end)
+        hl.exec_cmd("dbus-update-activation-environment --systemd --all")
 
       hl.bind("SUPER + S", hl.dsp.exec_cmd("alacritty"))
       hl.bind("SUPER + A", hl.dsp.exec_cmd("thunar"))

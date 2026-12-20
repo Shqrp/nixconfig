@@ -30,7 +30,7 @@
   home-manager = {
     sharedModules = [
       inputs.mangowm.hmModules.mango
-      inputs.nvf.homeManagerModules.default
+      inputs.nvf.homeModules.default
       inputs.sops-nix.homeManagerModules.sops
     ];
     useGlobalPkgs = true;
@@ -73,10 +73,12 @@
             pkgs-unstable.librepods
             moodle-dl
             localsend
+            seahorse
 
             # Libraries and backends
             thunar-volman
             tree-sitter
+            gcr
 
             # Developer stuff
             deno
@@ -86,6 +88,7 @@
             gcc
             mongodb-compass
             nixd
+            nil
             libclang
             insomnia
             neovide
@@ -126,6 +129,7 @@
             })
             vis
             pkgs-unstable.rustdesk
+            pkgs-unstable.spotifast
 
             kdePackages.breeze-icons
           ]
